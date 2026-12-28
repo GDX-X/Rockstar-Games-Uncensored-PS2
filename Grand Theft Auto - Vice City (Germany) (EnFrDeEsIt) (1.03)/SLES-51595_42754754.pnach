@@ -1,0 +1,12 @@
+gametitle=Grand Theft Auto - Vice City (Germany) (EnFrDeEsIt)" /ID SLES_515.95 /VER 1.03 /CRC 42754754
+comment=Converted By GDX
+
+[Uncensored Version]
+description=Re-enables blood and disables German mode
+patch=1,EE,00273E60,word,A383EDC0
+patch=1,EE,00273E64,word,A380B4E4
+patch=1,EE,0027A0A0,word,A383EDC0
+patch=1,EE,0027A0A4,word,A380B4E4
+\\ Memory flags: violence = 1, German mode = 0
+patch=1,EE,004BAF30,byte,01
+patch=1,EE,004B7654,byte,00

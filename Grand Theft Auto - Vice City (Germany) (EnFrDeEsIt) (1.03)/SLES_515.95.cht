@@ -1,0 +1,13 @@
+"Grand Theft Auto : Vice City" /ID SLES_515.95 /VER 1.03 /CRC 42754754
+Mastercode
+901153F8 0C0454A6
+
+[Uncensored Version]
+\\Restores blood effects and disables German censorship mode
+20273E60 A383EDC0
+20273E64 A380B4E4
+2027A0A0 A383EDC0
+2027A0A4 A380B4E4
+\\Memory flags: Violence = 1, German mode = 0
+004BAF30 00000001
+004B7654 00000000
