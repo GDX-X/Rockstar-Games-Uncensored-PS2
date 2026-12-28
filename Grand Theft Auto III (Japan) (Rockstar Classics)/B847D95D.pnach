@@ -6,3 +6,11 @@ patch=1,EE,2040B814,extended,00000001
 
 [Uncensored Dismemberment]
 patch=1,EE,2040D630,extended,00000001
+
+[Invert Camera Y-Axis (Right Stick)]
+description=Inverse la vue verticale au stick droit
+patch=1,EE,20282F9C,extended,00021023
+
+[Invert Aiming Y-Axis (Sniper-M16-Rocket Launcher)]
+description=Optionnel : inverse aussi la visee verticale des armes a lunette
+patch=1,EE,202830E4,extended,00021023

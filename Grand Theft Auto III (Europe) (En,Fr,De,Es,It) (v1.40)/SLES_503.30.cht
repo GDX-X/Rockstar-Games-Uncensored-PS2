@@ -7,3 +7,11 @@ Mastercode
 
 [Uncensored Dismemberment]
 20417130 00000001
+
+[Invert Camera Y-Axis (Right Stick)]
+2028011C 00021023
+
+[Invert Aiming Y-Axis (Sniper-M16-Rocket Launcher)]
+2028025C 0061100A
+20280260 03E00008
+20280264 00021023
