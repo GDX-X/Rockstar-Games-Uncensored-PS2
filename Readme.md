@@ -1,6 +1,8 @@
 These cheat codes will reactivate censorship in Rockstar Games titles on the PS2.
 This includes features such as blood, rampage modes, and dismemberment in Grand Theft Auto.
 
+The code allows you to invert the camera view, as Grand Theft Auto 3 does not include these options.
+
 How to Check Your Version of Grand Theft Auto:
 Open your .ISO file.
 
@@ -11,11 +13,6 @@ Look for the line starting with `VER =` to find your game version.
 File Formats:
 Use .CHT for Open PS2 Loader.
 Use .PNACH for PCSX2.
-
-# Censored German and Japanese versions of Vice City ?
-It seems that Rockstar has removed the blood textures in these versions.   
-(If you discover a solution, please open an issue.)
-
 
 # About Hot Coffee Grand Theft Auto San Andreas
 If you use Hot Coffee cheats DO NOT SAVE! MAY corrupt your save. Use only for fun  
